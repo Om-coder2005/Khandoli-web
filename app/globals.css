@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --khandoli-yellow: #FCC500;
+  --black: #000000;
+  --white: #FFFFFF;
+  --text-muted: #757575;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    scroll-behavior: smooth;
+    font-family: var(--font-montserrat), sans-serif;
+  }
+
+  body {
+    background-color: var(--white);
+    color: var(--black);
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Custom focus style for accessibility */
+  *:focus-visible {
+    outline: 2px solid var(--black);
+    outline-offset: 2px;
+  }
+}
+
+/* Base utility classes ensuring strict brand visual rules */
+.bg-khandoli-yellow {
+  background-color: #FCC500;
+}
+
+.text-khandoli-yellow {
+  color: #FCC500;
+}
+
+.border-khandoli-yellow {
+  border-color: #FCC500;
+}
+
+.bg-khandoli-black {
+  background-color: #000000;
+}
+
+.text-khandoli-black {
+  color: #000000;
+}
+
+.border-khandoli-black {
+  border-color: #000000;
+}
+
+.bg-khandoli-white {
+  background-color: #FFFFFF;
+}
+
+.text-khandoli-white {
+  color: #FFFFFF;
+}
+
+.text-khandoli-muted {
+  color: #757575;
+}

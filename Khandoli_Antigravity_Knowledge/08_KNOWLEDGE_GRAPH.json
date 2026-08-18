@@ -1,0 +1,258 @@
+{
+  "project": "Khandoli Nitin's Canteen",
+  "source_file": "Khandoli Nitins Canteen \u2013 hunger of foodies with the good taste.html",
+  "status": "MVP redesign planning",
+  "nodes": [
+    {
+      "id": "brand",
+      "type": "brand",
+      "name": "Khandoli Nitin's Canteen",
+      "status": "source"
+    },
+    {
+      "id": "home",
+      "type": "page",
+      "name": "Home",
+      "status": "source"
+    },
+    {
+      "id": "products",
+      "type": "page",
+      "name": "Products",
+      "status": "source"
+    },
+    {
+      "id": "story",
+      "type": "page",
+      "name": "Our Story",
+      "status": "source"
+    },
+    {
+      "id": "menu",
+      "type": "page",
+      "name": "Menu",
+      "status": "source"
+    },
+    {
+      "id": "reviews",
+      "type": "page",
+      "name": "Reviews",
+      "status": "source"
+    },
+    {
+      "id": "gallery",
+      "type": "page",
+      "name": "Gallery",
+      "status": "source"
+    },
+    {
+      "id": "contact",
+      "type": "page",
+      "name": "Contact",
+      "status": "source"
+    },
+    {
+      "id": "locations",
+      "type": "page",
+      "name": "Locations",
+      "status": "decision"
+    },
+    {
+      "id": "outlet",
+      "type": "entity",
+      "name": "Outlet",
+      "status": "decision"
+    },
+    {
+      "id": "franchise",
+      "type": "page",
+      "name": "Franchise",
+      "status": "decision"
+    },
+    {
+      "id": "franchise_form",
+      "type": "feature",
+      "name": "Franchise Enquiry Form",
+      "status": "decision"
+    },
+    {
+      "id": "map",
+      "type": "feature",
+      "name": "Outlet Map",
+      "status": "decision"
+    },
+    {
+      "id": "outlet_menu",
+      "type": "feature",
+      "name": "Outlet-specific Menu",
+      "status": "decision"
+    },
+    {
+      "id": "yellow",
+      "type": "token",
+      "name": "Khandoli Yellow",
+      "value": "#FCC500",
+      "status": "source"
+    },
+    {
+      "id": "black",
+      "type": "token",
+      "name": "Black",
+      "value": "#000000",
+      "status": "source"
+    },
+    {
+      "id": "white",
+      "type": "token",
+      "name": "White",
+      "value": "#FFFFFF",
+      "status": "source"
+    },
+    {
+      "id": "muted",
+      "type": "token",
+      "name": "Muted Text",
+      "value": "#757575",
+      "status": "source"
+    },
+    {
+      "id": "montserrat",
+      "type": "token",
+      "name": "Montserrat",
+      "status": "decision"
+    },
+    {
+      "id": "leaflet",
+      "type": "technology",
+      "name": "Leaflet + OpenStreetMap",
+      "status": "decision"
+    },
+    {
+      "id": "nextjs",
+      "type": "technology",
+      "name": "Next.js + TypeScript",
+      "status": "decision"
+    }
+  ],
+  "edges": [
+    [
+      "brand",
+      "home",
+      "has"
+    ],
+    [
+      "brand",
+      "products",
+      "has"
+    ],
+    [
+      "brand",
+      "story",
+      "has"
+    ],
+    [
+      "brand",
+      "menu",
+      "has"
+    ],
+    [
+      "brand",
+      "reviews",
+      "has"
+    ],
+    [
+      "brand",
+      "gallery",
+      "has"
+    ],
+    [
+      "brand",
+      "contact",
+      "has"
+    ],
+    [
+      "brand",
+      "locations",
+      "has"
+    ],
+    [
+      "brand",
+      "franchise",
+      "has"
+    ],
+    [
+      "locations",
+      "outlet",
+      "contains"
+    ],
+    [
+      "outlet",
+      "map",
+      "represented_by"
+    ],
+    [
+      "outlet",
+      "outlet_menu",
+      "has"
+    ],
+    [
+      "menu",
+      "outlet_menu",
+      "selects"
+    ],
+    [
+      "franchise",
+      "franchise_form",
+      "contains"
+    ],
+    [
+      "locations",
+      "map",
+      "uses"
+    ],
+    [
+      "map",
+      "leaflet",
+      "implemented_with"
+    ],
+    [
+      "brand",
+      "yellow",
+      "uses"
+    ],
+    [
+      "brand",
+      "black",
+      "uses"
+    ],
+    [
+      "brand",
+      "white",
+      "uses"
+    ],
+    [
+      "brand",
+      "muted",
+      "uses"
+    ],
+    [
+      "brand",
+      "montserrat",
+      "new_design_uses"
+    ],
+    [
+      "brand",
+      "nextjs",
+      "rebuilt_with"
+    ]
+  ],
+  "pending": [
+    "complete outlet dataset",
+    "outlet coordinates",
+    "outlet-specific menus",
+    "menu prices",
+    "franchise business information",
+    "approved imagery",
+    "verified contact information"
+  ]
+}
