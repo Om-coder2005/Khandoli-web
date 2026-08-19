@@ -44,7 +44,6 @@ export const LocationMap: React.FC<LocationMapProps> = ({
   // Dynamic import of Leaflet components for SSR safety
   const { MapContainer, TileLayer, Marker, Popup } = require("react-leaflet");
   const L = require("leaflet");
-  require("leaflet/dist/leaflet.css");
 
   // Filter outlets with valid coordinates
   const validOutlets = outlets.filter(
